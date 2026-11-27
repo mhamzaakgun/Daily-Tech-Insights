@@ -12,6 +12,28 @@ The goal is to track important developments across AI, software engineering, ope
 
 ### 2026-11
 
+- [2026-11-27 - Daily Tech Digest](posts/2026-11/2026-11-27.md)
+- [2026-11-26 - Daily Tech Digest](posts/2026-11/2026-11-26.md)
+- [2026-11-25 - Daily Tech Digest](posts/2026-11/2026-11-25.md)
+- [2026-11-24 - Daily Tech Digest](posts/2026-11/2026-11-24.md)
+- [2026-11-23 - Daily Tech Digest](posts/2026-11/2026-11-23.md)
+- [2026-11-22 - Daily Tech Digest](posts/2026-11/2026-11-22.md)
+- [2026-11-21 - Daily Tech Digest](posts/2026-11/2026-11-21.md)
+- [2026-11-20 - Daily Tech Digest](posts/2026-11/2026-11-20.md)
+- [2026-11-19 - Daily Tech Digest](posts/2026-11/2026-11-19.md)
+- [2026-11-18 - Daily Tech Digest](posts/2026-11/2026-11-18.md)
+- [2026-11-17 - Daily Tech Digest](posts/2026-11/2026-11-17.md)
+- [2026-11-16 - Daily Tech Digest](posts/2026-11/2026-11-16.md)
+- [2026-11-15 - Daily Tech Digest](posts/2026-11/2026-11-15.md)
+- [2026-11-14 - Daily Tech Digest](posts/2026-11/2026-11-14.md)
+- [2026-11-13 - Daily Tech Digest](posts/2026-11/2026-11-13.md)
+- [2026-11-12 - Daily Tech Digest](posts/2026-11/2026-11-12.md)
+- [2026-11-11 - Daily Tech Digest](posts/2026-11/2026-11-11.md)
+- [2026-11-10 - Daily Tech Digest](posts/2026-11/2026-11-10.md)
+- [2026-11-09 - Daily Tech Digest](posts/2026-11/2026-11-09.md)
+- [2026-11-08 - Daily Tech Digest](posts/2026-11/2026-11-08.md)
+- [2026-11-07 - Daily Tech Digest](posts/2026-11/2026-11-07.md)
+- [2026-11-06 - Daily Tech Digest](posts/2026-11/2026-11-06.md)
 - [2026-11-05 - Daily Tech Digest](posts/2026-11/2026-11-05.md)
 - [2026-11-04 - Daily Tech Digest](posts/2026-11/2026-11-04.md)
 
