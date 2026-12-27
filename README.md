@@ -12,6 +12,16 @@ The goal is to track important developments across AI, software engineering, ope
 
 ### 2026-12
 
+- [2026-12-27 - Daily Tech Digest](posts/2026-12/2026-12-27.md)
+- [2026-12-26 - Daily Tech Digest](posts/2026-12/2026-12-26.md)
+- [2026-12-25 - Daily Tech Digest](posts/2026-12/2026-12-25.md)
+- [2026-12-24 - Daily Tech Digest](posts/2026-12/2026-12-24.md)
+- [2026-12-23 - Daily Tech Digest](posts/2026-12/2026-12-23.md)
+- [2026-12-22 - Daily Tech Digest](posts/2026-12/2026-12-22.md)
+- [2026-12-21 - Daily Tech Digest](posts/2026-12/2026-12-21.md)
+- [2026-12-20 - Daily Tech Digest](posts/2026-12/2026-12-20.md)
+- [2026-12-19 - Daily Tech Digest](posts/2026-12/2026-12-19.md)
+- [2026-12-18 - Daily Tech Digest](posts/2026-12/2026-12-18.md)
 - [2026-12-17 - Daily Tech Digest](posts/2026-12/2026-12-17.md)
 - [2026-12-16 - Daily Tech Digest](posts/2026-12/2026-12-16.md)
 - [2026-12-15 - Daily Tech Digest](posts/2026-12/2026-12-15.md)
